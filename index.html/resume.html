@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Background Animation */
+    .bubbles {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+    .bubbles span {
+      position: absolute;
+      bottom: -50px;
+      background: rgba(0, 255, 240, 0.2);
+      border-radius: 50%;
+      animation: rise 10s infinite ease-in;
+    }
+    @keyframes rise {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-800px) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #00fff0;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px #00fff0;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      color: #00fff0;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+
+    section {
+      padding: 60px 10%;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #00fff0;
+      margin-bottom: 40px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-8px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    footer a {
+      color: #00fff0;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Bubbles Background -->
+  <div class="bubbles">
+    <span style="width:20px; height:20px; left:10%; animation-duration:6s;"></span>
+    <span style="width:25px; height:25px; left:20%; animation-duration:8s;"></span>
+    <span style="width:15px; height:15px; left:40%; animation-duration:5s;"></span>
+    <span style="width:35px; height:35px; left:60%; animation-duration:9s;"></span>
+    <span style="width:30px; height:30px; left:80%; animation-duration:7s;"></span>
+  </div>
+
+  <header data-aos="fade-down">
+    <img src="C:\Users\subha\OneDrive\Desktop\WhatsApp Image 2025-03-18 at 13.59.43_c25a36c7.jpg" alt="Your Photo" />
+    <h1>Hi, I'm Sanskar Verma</h1>
+    <p>Student | Electrical Engineering | Web Developer | Learner</p>
+  </header>
+
+  <section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p style="text-align:center;">
+      I am a passionate student who loves technology, coding, and creativity.  
+      I enjoy building interactive websites and learning new skills every day.
+    </p>
+  </section>
+
+  <section id="education" data-aos="zoom-in">
+    <h2>Education</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Bachelor of Electrical Engineering</h3>
+        <p>AKTU (2022 - 2026)</p>
+      </div>
+      <div class="card">
+        <h3>Diploma In Electrical Engineering</h3>
+        <p>SAMS Institute of Technology (2019 - 2021)</p>
+      </div>
+      <div class="card">
+        <h3>High School</h3>
+        <p>B.B. Inter college (2018 - 2019)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" data-aos="fade-right">
+    <h2>Skills</h2>
+    <div class="card-container">
+      <div class="card">HTML / CSS / JavaScript</div>
+      <div class="card">Python / Java / C++</div>
+      <div class="card">cyber security</div>
+      <div class="card">Node.js</div>
+      <div class="card">UI</div>
+    </div>
+  </section>
+
+  <section id="projects" data-aos="fade-left">
+    <h2>Projects</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A website to showcase my personal skills and projects.</p>
+      </div>
+      <div class="card">
+        <h3>Weather App</h3>
+        <p>Displays live weather data using OpenWeatherMap API.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" data-aos="flip-up">
+    <h2>Experience</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Web Development Intern</h3>
+        <p>Worked on interactive user interfaces and animations for websites.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" data-aos="zoom-in-up">
+    <h2>Contact Me</h2>
+    <p style="text-align:center;">
+      📞 <strong>Mobile:</strong> +91 8808202113<br>
+      📧 <strong>Email:</strong> <a href="mailto:vsanskar1@gmail.com" style="color:#00fff0;">vsanskar1@gmail.com</a>
+    </p>
+    <p style="text-align:center; margin-top:15px;">
+      <a href="https://www.linkedin.com/in/sanskar-verma-41976b257?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a> |
+      <a href="https://www.facebook.com/sanskar.verma.9849" target="_blank">Facebook</a> |
+      <a href="https://www.instagram.com/sanskar7796?igsh=eXpjNmNwenZuOTQ0" target="_blank">Instagram</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 [Sanskar Verma] | All Rights Reserved</p>
+  </footer>
+
+  <!-- Animation Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
